@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Eduarda Fernandes Ercolin, Desenvolvedora Front-End — projetos, habilidades e contato.">
+  <title>Portfólio | Eduarda Ercolin - Desenvolvedora Front-End</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+  <header>
+    <div class="wrapper">
+      <button type="button" class="menu-toggle" id="menuToggle" data-bs-toggle="offcanvas" data-bs-target="#sideMenu" aria-controls="sideMenu" aria-label="Abrir menu">
+        <i class="ri-menu-line"></i>
+      </button>
+      <a href="#sobre">
+        <h2>Eduarda Fernandes Ercolin</h2>
+      </a>
+      <div class="toggle">
+        <input type="checkbox" name="checkbox" id="checkbox" aria-label="Alternar tema claro/escuro">
+        <label for="checkbox" class="label">
+          <div class="box"></div>
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <section id="sobre" class="js-section">
+    <div class="bg-decor" aria-hidden="true">
+      <div class="glow-orb glow-orb-1"></div>
+      <div class="glow-orb glow-orb-2"></div>
+      <div class="dot-grid"></div>
+    </div>
+    <div class="wrapper">
+      <div class="banner">
+        <div class="intro">
+          <div class="title">
+            <h1></h1>
+            <span></span>
+            <p></p>
+          </div>
+          <div class="actions">
+            <a href="assets/cv/curriculo-eduarda-ercolin.pdf" download class="btn-cta">Baixar CV</a>
+            <a href="https://wa.me/5544997595917" target="_blank" class="btn-cta-outline">Entrar em contato</a>
+          </div>
+        </div>
+        <div class="profile">
+          <a href="https://github.com/heyeduarda" target="_blank">
+            <img src="assets/avatar.svg" alt="Avatar de Eduarda Ercolin">
+          </a>
+        </div>
+      </div>
+      <div class="about">
+        <span class="kicker">// sobre mim</span>
+        <h2>Quem é Eduarda</h2>
+        <p>
+          Sou Analista de Sistemas, formada pela UniCesumar, com pós-graduação em andamento em Engenharia de Software pela FAVENI e foco em Desenvolvimento Front-end.
+          Trabalho principalmente com HTML5, CSS3, JavaScript, React.js e Tailwind CSS, com experiência em consumo de APIs REST, construção de interfaces responsivas e boas práticas de Clean Code.
+          Minha trajetória também passa por liderança de TI, análise de dados com Power BI e design gráfico/UI com Photoshop e CorelDRAW, sempre dentro de metodologias ágeis como Scrum e Kanban.
+        </p>
+        <div class="stat-chips">
+          <span class="stat-chip"><i class="ri-briefcase-4-line"></i>3+ anos em TI</span>
+          <span class="stat-chip"><i class="ri-graduation-cap-line"></i>Pós-graduação em andamento</span>
+          <span class="stat-chip"><i class="ri-code-s-slash-line"></i>Foco em React &amp; Tailwind</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="js-section">
+    <div class="skills">
+      <div class="wrapper">
+        <span class="kicker">// habilidades</span>
+        <h2>Stack &amp; ferramentas</h2>
+        <div class="row gx-4 gy-4 justify-content-center cards" id="skillsCards"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="js-section">
+    <div class="wrapper">
+      <span class="kicker">// projetos</span>
+      <h2>O que já construí</h2>
+      <div class="row gx-4 gy-4 cards-projects" id="projectsCards"></div>
+    </div>
+  </section>
+
+  <section id="contacts" class="js-section">
+    <div class="contacts">
+      <div class="wrapper">
+        <span class="kicker">// contato</span>
+        <h2>Vamos conversar?</h2>
+        <div class="icons">
+          <div class="icon">
+            <a href="mailto:eduarda.ercolin@hotmail.com" target="_blank">
+              <div class="box"><i class="ri-mail-line"></i></div>
+            </a>
+            <a href="mailto:eduarda.ercolin@hotmail.com" target="_blank">
+              <p>E-mail</p>
+            </a>
+            <a href="mailto:eduarda.ercolin@hotmail.com" target="_blank">
+              <p>eduarda.ercolin@hotmail.com</p>
+            </a>
+          </div>
+          <div class="icon">
+            <a href="https://wa.me/5544997595917" target="_blank">
+              <div class="box"><i class="ri-whatsapp-line"></i></div>
+            </a>
+            <a href="https://wa.me/5544997595917" target="_blank">
+              <p>WhatsApp</p>
+            </a>
+            <a href="https://wa.me/5544997595917" target="_blank">
+              <p>(44) 99759-5917</p>
+            </a>
+          </div>
+          <div class="icon">
+            <a href="https://github.com/heyeduarda" target="_blank">
+              <div class="box"><i class="ri-github-line"></i></div>
+            </a>
+            <a href="https://github.com/heyeduarda" target="_blank">
+              <p>GitHub</p>
+            </a>
+            <a href="https://github.com/heyeduarda" target="_blank">
+              <p>@heyeduarda</p>
+            </a>
+          </div>
+          <div class="icon">
+            <a href="https://linkedin.com/in/fernandes-eduarda" target="_blank">
+              <div class="box"><i class="ri-linkedin-box-line"></i></div>
+            </a>
+            <a href="https://linkedin.com/in/fernandes-eduarda" target="_blank">
+              <p>LinkedIn</p>
+            </a>
+            <a href="https://linkedin.com/in/fernandes-eduarda" target="_blank">
+              <p>@fernandes-eduarda</p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Eduarda Ercolin. Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- Modal de detalhes do projeto (Bootstrap) -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-hidden="true" aria-labelledby="projectModalTitle">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title" id="projectModalTitle"></h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body">
+          <img id="projectModalImage" src="" alt="" class="modal-cover">
+          <p id="projectModalDescription"></p>
+          <div id="projectModalTech" class="tech-badges"></div>
+        </div>
+        <div class="modal-footer">
+          <a id="projectModalSite" href="" target="_blank" class="btn-cta">Acessar projeto</a>
+          <a id="projectModalRepo" href="" target="_blank" class="btn-cta-outline">Acessar repositório</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="sideMenu" aria-labelledby="sideMenuLabel">
+    <div class="offcanvas-header">
+      <span class="kicker" id="sideMenuLabel">Menu</span>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Fechar"></button>
+    </div>
+    <div class="offcanvas-body">
+      <p class="side-menu-greeting">Bem-vindo ao meu Portfólio :)</p>
+      <nav>
+        <a href="#sobre"><span class="nav-index">01</span>Sobre</a>
+        <a href="#skills"><span class="nav-index">02</span>Habilidades</a>
+        <a href="#projects"><span class="nav-index">03</span>Projetos</a>
+        <a href="#contacts"><span class="nav-index">04</span>Contatos</a>
+      </nav>
+    </div>
+  </div>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Eduarda Fernandes Ercolin",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sarandi",
+        "addressRegion": "PR",
+        "addressCountry": "BR"
+      },
+      "url": "https://github.com/heyeduarda",
+      "jobTitle": "Desenvolvedora Front-End",
+      "email": "mailto:eduarda.ercolin@hotmail.com",
+      "telephone": "https://wa.me/5544997595917",
+      "sameAs": ["https://github.com/heyeduarda", "https://linkedin.com/in/fernandes-eduarda"]
+    }
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script defer src="scripts/data.js"></script>
+  <script defer src="scripts/render.js"></script>
+  <script defer src="scripts/main.js"></script>
+</body>
+
+</html>
